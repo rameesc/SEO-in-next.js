@@ -28,6 +28,9 @@
      --color-dark: #343a40;
 
 }
+.closemenu{
+    transform:translateX(-1000px);
+}
 .container{
     width: 80%;
 }
