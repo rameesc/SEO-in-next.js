@@ -4,7 +4,7 @@ import clsx from "clsx"
 
 
 
-export const MobileMenu=({ menuopen,path,close}:{ menuopen:boolean,path:string,close:()=>void})=>{
+export const MobileMenu=({ menuopen=false,path,close}:{ menuopen:boolean,path:string,close:()=>void})=>{
 
     return(
         <div className={clsx(" top-[0px] lg:hidden fixed transition-all gap-3 flex flex-col duration-500 z-50 w-full p-5 h-[200px] bg-blue ",
@@ -12,7 +12,7 @@ export const MobileMenu=({ menuopen,path,close}:{ menuopen:boolean,path:string,c
 
         )}>  
                
-               <h1 onClick={close} className="text-red-700 cursor-pointer absolute top-0 right-[20px] text-[35px]">x</h1>
+               <button onClick={close} className="text-red-700 cursor-pointer absolute top-0 right-[20px] text-[35px]">x</button>
             
              {navMenu.map((item)=>(
                     <li key={item.id}
